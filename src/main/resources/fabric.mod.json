@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoparkour",
+  "version": "${version}",
+  "name": "AutoParkour AI v7",
+  "description": "Zero-Void 240Hz AI parkour engine v7 pro Minecraft 26.3 s opravou vy=-0.0784 edge-bugu, explicitním rušením sprintu, chytrým Skip-Align, Walk-Lead pro 3b+1y/3x1+1y a černou skříňkou (Flight Recorder) do souboru.",
+  "authors": ["AutoParkour"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cz.autoparkour.AutoParkourClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

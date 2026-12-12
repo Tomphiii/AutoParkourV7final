@@ -1,0 +1,8 @@
+{
+  "key.category.autoparkour.main": "AutoParkour AI v7",
+  "key.autoparkour.toggle": "Zapnout / Vypnout AutoParkour",
+  "key.autoparkour.cycle_mode": "Přepnout režim (Auto-Pilot / Edge Assist)",
+  "key.autoparkour.toggle_brake": "Přepnout brzdu při dopadu (Air-Brake)",
+  "key.autoparkour.toggle_hud": "Zobrazit / Skrýt HUD",
+  "key.autoparkour.dump_log": "Uložit debug záznam (Black-Box Dump)"
+}
